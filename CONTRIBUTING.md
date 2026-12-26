@@ -107,6 +107,9 @@ file as it is. Its `format` and `app` fields are allowed, as long as `app` match
 | `PeerMessage` | A message came from another session | `peer` |
 | `PromptSuggested` | Claude's suggested next prompt was put in your message box | `suggested` |
 | `ListEnd` | Up or Home at the top of a list, Down or End at the bottom, had nowhere to go | `edge` |
+| `TopicNew` | Arrowing through a chat's messages, you moved into another topic and are on its title | `topicnew` |
+| `TopicTop` | Arrowing up, you reached the title of the topic you're in | `topictop` |
+| `TopicBottom` | You reached a topic's last message | `topicbottom` |
 
 The Chat Place's built-in sounds are its own, one per event (app-kit's `sounds/thechatplace/`);
 none is QuickMail's. A scheme for The Chat Place uses these names.
